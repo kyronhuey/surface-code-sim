@@ -1,0 +1,3 @@
+stim==1.16.0
+PyMatching==2.4.0
+numpy

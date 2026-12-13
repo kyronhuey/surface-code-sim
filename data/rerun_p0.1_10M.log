@@ -1,0 +1,3 @@
+p=0.1% d=3 shots=10000000 errors=7964 eps/round=0.0002656 (1.2s)
+p=0.1% d=5 shots=10000000 errors=1265 eps/round=2.53e-05 (12.6s)
+p=0.1% d=7 shots=10000000 errors=164 eps/round=2.343e-06 (43.8s)
